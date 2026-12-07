@@ -32,7 +32,7 @@ Autonomous+remote data collection was established in 3 steps:
 **1** In line sensors (pH, conductivity, mass flow, pressure) take a measurement and transmit it via wired digital or analog signal to the ESP32  
 **2** ESP32 transmits the data via WiFi to our Google Drive  
 **3** The data is plotted live in a dashboard for real-time process monitoring.  
-The gif below shows an off-line demo of live data collection.
+The gif below shows an off-line demo of live data collection.  
 ![](assets/img/portfolio/startups/dashboard-demo.gif)
 ### CarbonBridge | Mechanical Engineer
 At the time of my employment, [CarbonBridge](https://carbonbridge.io/) was a pre-seed startup based in the [HAX space in Newark](https://hax.co/). CarbonBridge converts methane waste gas to liquid methanol fuel via direct-gas bacterial fermentation.
