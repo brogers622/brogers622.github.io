@@ -9,7 +9,7 @@ caption:
   subtitle: sustainability-oriented hard tech startups in NYC
   thumbnail: assets/img/portfolio/rad/thumbnail-rad.png
 ---
-The Resisting Automated Disempowerment [(RAD) Collective](https://radnyc.net/) is a grassroots community in NYC fighting to protect human life, joy, and democracy from dangerous AI. My fellow leads and I launched the group in the Summer of 2026 after having met via other AI safety related volunteering. We fight for NYC and NY State policy that empowers people and prevents concentration of power in the hands of an unelected few.
+The Resisting Automated Disempowerment [(RAD) Collective](https://radnyc.net/) is a grassroots community in NYC fighting to protect human life, joy, and democracy from dangerous AI. My fellow leads and I launched the group in the Summer of 2026 after having met via other AI-safety-related volunteering. We fight for NYC and NY State policy that keeps power in the hands of the people and prevents its concentration in a few unelected executives.
 
 Our group has three pillars of action:
 
