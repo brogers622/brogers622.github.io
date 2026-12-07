@@ -13,18 +13,18 @@ The Resisting Automated Disempowerment [(RAD) Collective](https://radnyc.net/) i
 
 Our group has three pillars of action:
 
-**Engagement**
+### Engagement
 
 ![](assets/img/portfolio/rad/engagement.png)
 
-**Education**
+### Education
 
 ![](assets/img/portfolio/rad/education.png)
 
-**Policy**
+### Policy
 
 ![](assets/img/portfolio/rad/policy.png)
 
-Here I am delivery a testimony at NY City Hall! [Watch here](https://radnyc.net/policy/2026-10-05-testimony).
+Here I am delivering a testimony at NY City Hall! [Watch here](https://radnyc.net/policy/2026-10-05-testimony).
 
 ![](assets/img/portfolio/rad/testimony.png)
