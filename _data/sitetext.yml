@@ -47,27 +47,27 @@ en: &DEFAULT_EN
     # left is the default
     #start_align: "left"
     events:
-      - title: "Amador Valley High School"
+      - title: "Amador Valley High School 🍎"
         year: "2013-2017"
         desc: "A high school in the East Bay full of lovely students and teachers. The cradle of my interests in math and physics!"
         image: assets/img/timeline/avhs.png
         alt:
-      - title: "Gap Year Research"
+      - title: "Gap Year Research 🔬"
         year: "2017-2018"
         desc: "I took a gap year between high school and college to stay close to family. During that year I assisted exobiology research at NASA Ames Research Center."
         image: assets/img/timeline/nasa.png
         alt:
-      - title: "University of Southern California"
+      - title: "University of Southern California 🎓"
         year: "2018-2022"
         desc: "I moved from the Bay to LA to study mechanical engineering. In addition to my coursework, I did cardiovascular fluid dynamics research, tutored fellow engineering students, co-organized a sustainability club, (briefly) studied abroad in New Zealand, and took my first dance classes."
         image: assets/img/timeline/viterbi.png
         alt: image alt text
-      - title: "Climate Tech in NYC"
+      - title: "Climate Tech in NYC 🗽"
         year: "2023-present"
         desc: "I moved to New York City and joined Edge Foods as Lead Bioprocess Engineer in the first months of 2023. Since, I've also done methanotroph bioreactor design at Carbonbridge, shrimp-based leather scale up at TômTex, and soy protein fiber spinning at SIMULATE. On the side, I've done some catering, tutoring, and Lindy Hop!"
         image: assets/img/timeline/nyc.png
         alt:
-      - title: "Grassroots AI Safety🤖"
+      - title: "Grassroots AI Safety 🤖"
         year: "2025-present"
         desc: "To be concise, my greatest concern about AI is power concentration. Since ~2022, I've felt that the recklessness and rate of frontier AI development threaten to concentrate power in few hands and disempower most voices in our democracy. I started doing grassroots organizing in 2025 with the goal of empowering citizens to combat this. I'm currently co-lead of [RAD Collective](https://radnyc.net/)"
         image: assets/img/timeline/rad.png

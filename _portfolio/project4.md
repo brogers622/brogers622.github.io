@@ -1,41 +1,50 @@
 ---
-title: Research Assistant
-subtitle: NASA Ames Research Center, Exobiology Branch, 2017-2018
-[//]: # image: assets/img/portfolio/nasa/01-full.jpg
-[//]: # alt: none
+title: Flexible Wave Energy Converter
+subtitle: senior design project - design, fabrication, testing, and analysis of a novel compliant-membrane-based hydroelectric generator
+[//]: # image: assets/img/portfolio/02-full.jpg
+[//]: # alt: Keep Exploring
 
 caption:
-  title: Exobiology Research Assistance
-  subtitle: NASA Ames Research Center
-  thumbnail: assets/img/portfolio/nasa/thumbnail-nasa.png
+  title: Flexible Wave Energy Converter
+  subtitle: design, fabrication, testing
+  thumbnail: assets/img/portfolio/wec/thumbnail-wec.png
 ---
-I worked at NASA Ames Research Center as an exobiology research assistant under the leadership of [Dr. Christoper McKay](https://en.wikipedia.org/wiki/Christopher_McKay) during a gap year between high school and college (2017-2018). I provided engineering and research assistance on varied projects, the most significant of which were: **Ice Rheology Instrument Proposal**, **ELSAH Collector Cone Design Research**, **Mars Habitat Protype**, and **Icebreaker Biobarrier Concept Build**.
-### Ice Rheology Instrument Proposal
-I provided design input and CAD drawings for a funding proposal for the design and manufacture of an instrument intended to measure the rheological properties of ice in Pluto-simulating conditions. It was submitted in December 2017 to [Dr. Michael Bicay](https://en.wikipedia.org/wiki/Michael_Bicay), Director of Science at NASA Ames Research Center. I contributed the 3D CAD drawings of the proposed instrument on page 12 of the [proposal](https://github.com/brogers622/portfolio/blob/64a3e6f8874ff6110cf48e0aaaf6ff31f416f632/NASA%20Instrument%20Funding%20Proposal.pdf).
+In the final semester of our mechanical engineering bachelors at USC, two fellow students and I designed and fabricated a novel device that converted water wave energy to electrical energy. The process is summarized below; for more detailed descriptions feel free to check out the [final report](assets/img/portfolio/wec/report.pdf) and [presentation slides](assets/img/portfolio/wec/slides.pdf).
+### Design
+The goal of the device was to convert a portion of a water wave's kinetic and potential energy to electrical energy by leveraging variation of pressure along the length of a wave. A diagram of the device is shown below:
 
-![](assets/img/portfolio/nasa/team.png)
-### ELSAH Collector Cone Design Research
-[ELSAH](https://en.wikipedia.org/wiki/Enceladus_Life_Signatures_and_Habitability) is a proposed NASA mission in which a craft would pass by Saturn’s moon Enceladus and through its plumes to collect material samples and assess the possibility of life. I assisted the design and 3D modelling of potential collector cone designs. A CAD model of a cone cross section and a 3D print of a cone insert are shown below.
+![](assets/img/portfolio/wec/diagram.png)
 
-![](assets/img/portfolio/nasa/prototypes.png)
+The system consists of two rigid boxes connected by a rigid tube. The top of each rigid box has a large orifice covered by a compliant membrane. Because the boxes are sealed by these membranes, the fluid inside the system is closed off from the external environment and thus maintains a constant volume. Inside the tube is a piston that may slide with relatively little friction and separates the internal system volume into two equal volumes.
 
-The manufactured stainless steel cones are shone below. To test collection efficacy, my boss [David Wilson](https://www.linkedin.com/in/david-willson-92713b8b/) and I launched a known mass of microbeads at each cone (to emulate a plume fly-by) and measured cone mass before and after.
+The system is submerged in shallow water, and waves propagate from left to right over the system. The boxes are separated such that they are subjected to pressure waves that are out of phase with each other. This results in a periodic pressure differential across both membranes, which causes the membranes to bulge in and out cyclically, which pushes the piston back and forth through the tube.
 
-![](assets/img/portfolio/nasa/cones.png)
-### Mars Habitat Protype
-David designed a multipurpose habitat for extended crewed missions on Mars. I assisted the construction of a full-scale mockup of one cylindrical section for the presentation of his proposed design to fellow scientists.
+The piston has a magnet inside of it, and a solenoid is coiled around the exterior of the tube. Consequently, as the piston-magnet oscillates in the tube, a portion of its kinetic energy is converted electromagnetically to electrical energy.
 
-Based on his design, I made 3D and 2D CAD models of the pieces necessary to construct a wood prototype and cut them out of plywood using a 3 axis CNC mill, as shown below.
+Some of the key design parameters included box/orifice dimensions, how to seal membrane over orifice, tube diameter, box separation distance, and material selection.
+### Fabrication
+Acrylic was selected to construct most of the system due to its low cost, water proofness, and ease of laser cutting. Rubber sheet was used as the compliant membrane. A piston was machined out of an acrylic rod. The piston with magnets and a box are shown below.
 
-![](assets/img/portfolio/nasa/cnc.png)
+![](assets/img/portfolio/wec/piston.png)
+![](assets/img/portfolio/wec/box.png)
 
-The top and bottom halves of the cylindrical mockup section are shown below.
+The assembled system is shown below.
 
-![](assets/img/portfolio/nasa/hab.png)
-### Icebreaker Biobarrier Concept Build
-Icebreaker Life is a proposed NASA mission to investigate for signs of life on Mars. I designed, 3D modeled, and constructed a model of the Icebreaker mission biobarrier for presentation purposes (not for actual mission use). A biobarrier is a protective seal used to prevent astronautical equipment from contaminating other planets with Earth life. CAD and wood models of the biobarrier are shown below.
+![](assets/img/portfolio/wec/assembled.png)
+### Data Collection
+To test the system, we placed it in a pre-existing water channel with a mechanical rectifier and damper. We used a phone camera to measure incident wave size, an oscilloscope to measure the voltage output of the device, and a differential pressure sensor to measure the difference in pressure on either side of the piston. Data collection instrumentation and example outputs are shown below.
 
-![](assets/img/portfolio/nasa/biobarrier.png)
-### Butler and Brown Manufacturing LLC, CAD Contractor
-For about 6 months at the end of 2017 I also worked in a machine shop that specialized in car, boat, and elevator parts. This wasn't part of my work at NASA Ames but I thought I'd throw it in here as the owner of the shop often worked with the machinist I worked under at Ames, which is how I got connected. As a CAD contractor I translated 2D drawings to 3D models and sometimes drew up original 3D models with design input from the owner. 
-![](assets/img/portfolio/nasa/auto-part.png)
+![](assets/img/portfolio/wec/data-collection.png)
+We wrote a script in NI LabVIEW to control our instrumentation and orchestrate data collection. Below is a video of the system in action!
+
+[![wec-test](assets/img/portfolio/wec/wec-test.png)](https://youtu.be/ptgLmCBFp4U?si=9ab0IVuo7szTsavc)
+### Data Analysis and Presentation
+The inputs of interest were incident wave amplitude [cm] and frequency [Hz]. The outputs of interest were electrical power output [mW] and percent efficiency of conversion of wave power to electrical power.
+
+We found the efficiency of conversion was very low, but that the system produced a significant amount of electrical power. Power output increased with incident wave amplitude and had an incident wave frequency 'sweet spot' around 0.5-0.7Hz. The maximum efficiency was around 0.05% and the maximum power output was 14mW. Our findings are summarized in the chart below.
+
+![](assets/img/portfolio/wec/wec-results.png)
+
+Here is a [poster summary](assets/img/portfolio/wec/poster.pdf) of our findings that we presented at an end-of-semester showcase. And here is a photo of my teammates (David and Yifan) and me with our poster!
+
+![](assets/img/portfolio/wec/team.png)
