@@ -72,6 +72,7 @@ en: &DEFAULT_EN
         desc: "To be concise, my greatest concern about AI is power concentration. Since ~2022, I've felt that the recklessness and rate of fontier AI development threaten to concentrate power in few hands and disempower most voices in our democracy. I started doing grassroots organizing in 2025 with the goal of empowering citizens to change the course. I'm currently co-lead of RAD Collective"
         image: assets/img/timeline/rad.png
         alt: image alt text
+        image: assets/img/timeline/viterbi.png
         # you can enforce the alignment
         align: right
     #end: "To Be Continued..."
