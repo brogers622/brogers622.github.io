@@ -69,12 +69,11 @@ en: &DEFAULT_EN
         alt:
       - title: "Grassroots AI Safety🤖"
         year: "2025-present"
-        desc: "To be concise, my greatest concern about AI is power concentration. Since ~2022, I've felt that the recklessness and rate of fontier AI development threaten to concentrate power in few hands and disempower most voices in our democracy. I started doing grassroots organizing in 2025 with the goal of empowering citizens to change the course. I'm currently co-lead of RAD Collective"
+        desc: "To be concise, my greatest concern about AI is power concentration. Since ~2022, I've felt that the recklessness and rate of frontier AI development threaten to concentrate power in few hands and disempower most voices in our democracy. I started doing grassroots organizing in 2025 with the goal of empowering citizens to combat this. I'm currently co-lead of [RAD Collective](https://radnyc.net/)"
         image: assets/img/timeline/rad.png
         alt: image alt text
-        image: assets/img/timeline/viterbi.png
         # you can enforce the alignment
-        align: right
+        #align: right
     #end: "To Be Continued..."
 
   services:
@@ -105,7 +104,8 @@ en: &DEFAULT_EN
   about:
     title: "Thanks for stopping by!"
     text: ""
-    body: "Here are my [LinkedIn](https://www.linkedin.com/in/brycerogers1/) and [resume](https://github.com/brogers622/portfolio/blob/6afaa1500a38f80493713739359027eaeda9b37e/Bryce%20Rogers%20Resume.pdf) in case you're interested. Please feel free to reach out to me at brogers622@gmail.com\n\n"
+    body: "Here is my [LinkedIn](https://www.linkedin.com/in/brycerogers1/) in case you're interested. Feel free to reach out to me at brogers622@gmail.com\n\n"
+    #[resume](https://github.com/brogers622/portfolio/blob/6afaa1500a38f80493713739359027eaeda9b37e/Bryce%20Rogers%20Resume.pdf)
     section: about
 
   footer:
